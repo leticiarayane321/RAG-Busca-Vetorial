@@ -1,0 +1,11 @@
+Python 3.13.18 | Linux-6.6.159+-x86_64-with-glibc2.39
+GPU: Tesla T4
+torch: 2.14.1+cu130
+transformers: 5.24.1
+sentence-transformers: 5.7.0
+faiss-cpu: 1.16.1
+datasets: 5.0.1
+Embeddings: sentence-transformers/all-MiniLM-L6-v2 (dim 384) | LLM: Qwen/Qwen2.5-3B-Instruct (fp16)
+Base: 20233 parágrafos -> 29024 chunks (chunk=120 palavras, overlap=25)
+Tempo de extração dos embeddings: 59.6s
+Seed: 42 | N avaliação RAG: 600 | N benchmark índices: 500

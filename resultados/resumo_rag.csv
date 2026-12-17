@@ -1,0 +1,9 @@
+Métrica,Sem RAG,"Com RAG (HNSW, k=3)",Oracle (parágrafo correto)
+Exact Match geral (%),42.5 [38.5–46.3],40.2 [36.3–43.8],37.7 [33.8–41.3]
+F1 geral (%),44.7 [40.8–48.5],50.2 [46.7–53.6],52.3 [49.1–55.5]
+F1 – respondíveis (%),4.7 [3.5–6.0],23.4 [20.6–26.1],33.0 [30.5–35.4]
+Abstenção indevida – respondíveis (%),65.0 [59.7–70.3],27.0 [22.3–32.0],8.3 [5.3–11.7]
+Alucinação – não respondíveis (%),15.3 [11.3–19.7],23.0 [18.0–27.7],28.3 [23.3–33.7]
+Latência média total (s),0.587,0.885,0.835
+Hit@3 doc – respondíveis (%),—,73.7 [68.7–78.3],100 (por construção)
+Hit@3 resposta nos chunks – respondíveis (%),—,76.3 [71.3–81.0],100 (por construção)
